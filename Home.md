@@ -15,6 +15,17 @@
     * **Lisa, Jeff**, probably start by doing some review of datasets and answering questions above. Then play with
       software a bit, then start defining and prioritizing features. **Maile** can turn these into specific
       designs.
+  * Implementation
+    * **Swizec** 
+      * Look over code for big architecture mistakes. 
+      * SparkBars are pretty much pure D3 inside react. Is that making them slow?
+    * **Sigfried**
+      * Continue coding, possibly out loud with people watching to help folks get to understand existing
+        code base.
+      * Add SparkBars to Dimsetsets component
+      * Show measures and stats for each dimension
+      * Dimension config controls: categorize dimension as Time/ordinal/x
+      * Allow nesting of dimensions that (can) have a hierarchical relationship. (Use drag/drop?)
 
 ## Datasets
 
