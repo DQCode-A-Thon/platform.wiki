@@ -1,3 +1,10 @@
+Jeff, Lisa, Erin, Maile-
+1. Network mapping of dim_sets (where are there linkages that can be leveraged)
+2. High-value dimensions ( like time, anything)
+3. 
+
+
+
 # InfoViz DQ Platform
 
 ## Todo
