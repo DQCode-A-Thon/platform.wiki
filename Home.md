@@ -12,7 +12,7 @@
 
 ## Platform
   * Design
-    * **Lisa**, probably start by doing some review of datasets and answering questions above. Then play with
+    * **Lisa, Jeff**, probably start by doing some review of datasets and answering questions above. Then play with
       software a bit, then start defining and prioritizing features. **Maile** can turn these into specific
       designs.
 
