@@ -2,13 +2,19 @@
 
 ## Todo
 
-* Review datasets **Lisa, Jeff, with sql and python help from Taylor**
+* Review datasets (**Lisa, Jeff**, with sql and python help from **Taylor**)
   * Look at measures and dimensions
   * How many?
   * Useful?
   * Similar to other datasets?
   * Anything we should just ignore?
   * Where there are a huge number of especially measures, what might we do to help a user find ones of interest?
+
+## Platform
+  * Design
+    * **Lisa**, probably start by doing some review of datasets and answering questions above. Then play with
+      software a bit, then start defining and prioritizing features. **Maile** can turn these into specific
+      designs.
 
 ## Datasets
 
