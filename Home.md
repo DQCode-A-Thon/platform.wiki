@@ -35,7 +35,7 @@
     * **Jeff**
       * Bring in terminology/ontology resources as appropriate.
       * Even if you're not contributing much to Javascript/D3/React programming, you could be reviewing 
-        architecture with **Swizec**. You're the most serious CS guy here. We should make use of that
+        architecture with **Swizec**. You're probably the most serious CS guy here; we should make use of that
         in addition to your informatics skills.
 
 ## Datasets
