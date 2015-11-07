@@ -24,6 +24,7 @@
     * **Swizec** 
       * Look over code for big architecture mistakes. 
       * SparkBars are pretty much pure D3 inside react. Is that making them slow?
+      * Get reload on schema change working right
     * **Sigfried**
       * Continue coding, possibly out loud with people watching to help folks get to understand existing
         code base.
