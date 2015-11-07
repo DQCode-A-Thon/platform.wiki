@@ -17,6 +17,9 @@
     * **Lisa, Jeff**, probably start by doing some review of datasets and answering questions above. Then play with
       software a bit, then start defining and prioritizing features. **Maile** can turn these into specific
       designs.
+  * **Lisa** Think about language being used in the interface. Dimension, value, dimsetset, 
+    measure, record are useful terms for understanding the data in the abstract. Can we increase user
+    understanding without sacrificing sense and power in representing data elements?
   * Implementation
     * **Swizec** 
       * Look over code for big architecture mistakes. 
