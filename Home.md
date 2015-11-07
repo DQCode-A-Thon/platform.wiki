@@ -9,6 +9,8 @@
   * Similar to other datasets?
   * Anything we should just ignore?
   * Where there are a huge number of especially measures, what might we do to help a user find ones of interest?
+  * How can dataset data be enriched with terminology/ontology resources? Can we categorize ICD-9 
+    codes, for instance?
 
 ## Platform
   * Design
@@ -26,12 +28,22 @@
       * Show measures and stats for each dimension
       * Dimension config controls: categorize dimension as Time/ordinal/x
       * Allow nesting of dimensions that (can) have a hierarchical relationship. (Use drag/drop?)
+    * **Taylor**
+      * Fix install process/readme so it isn't so hard for people to install software
+      * Set up on Heroku
+      * Data munge code (described below for pcornet problem)
+    * **Jeff**
+      * Bring in terminology/ontology resources as appropriate.
+      * Even if you're not contributing much to Javascript/D3/React programming, you could be reviewing 
+        architecture with **Swizec**. You're the most serious CS guy here. We should make use of that
+        in addition to your informatics skills.
 
 ## Datasets
 
 ### phis
 ### pcornet
-  Sigfried's datamunge code wasn't able to import all of pcornet. Should we rewrite the code to handle bigger inputs? Should we figure out how to do it in pieces? **Taylor, Jeff**
+  Sigfried's datamunge code wasn't able to import all of pcornet. Should we rewrite the code to handle 
+  bigger inputs? Should we figure out how to do it in pieces? **Taylor, Jeff**
 ### ms
 ### chco
   From Achilles
