@@ -1,0 +1,16 @@
+# DQ CDM Problem Analysis
+
+This is a powerful model but the data transformations make the different data sources mostly incompatible.
+
+## Measures
+* Measures are named inconsistently. For example, MS and PCORnet name their measures by an aggregate of the dimension sets and some other metadata, whereas PHIS names their measures by research questions. In PCORnet, it is possible in general to aggregate measures with the same dimension sets (because measure names are virtually meaningless), whereas in PHIS the measure name is a 'prime stratification' that takes precedence over other stratifiers.
+* Measure ids are duplicated across datasets - so the datasets can't be merged.
+
+## Dimensions
+* Not all relevant dimensions are included in the data, some are only captured in the measure name. For example, the Achilles data sets contain additional stratifications in the measure name.
+* Metadata regarding type of data need to be included - can the measure be aggregated? Is it a time series or a categorical variable?
+* Time formats are inconsistent
+* Sometimes the dim_name provides categorical information, sometimes the dim_value provides the categorical information (phis does this - there is only one dimension set).
+
+## General
+* Naming conventions are not consistent (this was discussed at lunch on Saturday).
