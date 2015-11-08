@@ -1,6 +1,6 @@
 # DQ CDM Problem Analysis
 
-This is a powerful model but the data transformations make the different data sources mostly incompatible.
+This is a powerful model but the data transformations make the different data sources mostly incompatible. Only the Achilles data is imported with sufficient fidelity in the metadata for generalized tools to take advantage of the DQCDM.
 
 ## Measures
 * Measures are named inconsistently. For example, MS and PCORnet name their measures by an aggregate of the dimension sets and some other metadata, whereas PHIS names their measures by research questions. In PCORnet, it is possible in general to aggregate measures with the same dimension sets (because measure names are virtually meaningless), whereas in PHIS the measure name is a 'prime stratification' that takes precedence over other stratifiers.
