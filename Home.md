@@ -7,7 +7,14 @@
 4.. With dim_set --> heat map of dimension ratio of value count to value count total (example condition); if 2 dimensions--> 2 heat maps dim 1 x dim 2 -value 1, dim 1 x dim 2-value 2, dim 1 x dim i. But then need to go dim 2 x dim 1, etc.   
 5. Key dimensions --like year, age, gender (consider how to tag, explore)
 6. If you only have your own data to monitor the process of data acquisition - what methods can use to do this. 
-**Statistical Process Control (Statistical Quality Control - need learn more) methods based on data data-time capture (not ETL/db acquisition date)
+**Statistical Process Control (Statistical Quality Control - need learn more) methods based on data data-time capture (not ETL/db acquisition date). 
+**Example of value:
+****Control charts attempt to distinguish between two types of process variation:
+
+    Common cause variation, which is intrinsic to the process and will always be present.
+    Special cause variation, which stems from external sources and indicates that the process is out of statistical control.
+
+** http://asq.org/learn-about-quality/statistical-process-control/overview/overview.html
 7. Suggestions: 
 **need conventions for transforming DQ measures to CDM, especially regarding dim_set name,
 **classifying DQ measures by type - [completeness, fidelity, uniqueness, plausibility] and [verification, validation]
