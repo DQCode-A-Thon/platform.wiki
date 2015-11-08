@@ -11,6 +11,8 @@ This is a powerful model but the data transformations make the different data so
 * Metadata regarding type of data need to be included - can the measure be aggregated? Is it a time series or a categorical variable?
 * Time formats are inconsistent
 * Sometimes the dim_name provides categorical information, sometimes the dim_value provides the categorical information (phis does this - there is only one dimension set).
+* It is awkward to have a fixed number of dimensions in the dimension set table. Why not take advantage of the star schema design and make it unlimited?
 
 ## General
 * Naming conventions are not consistent (this was discussed at lunch on Saturday).
+* The schema is cumbersome for analysis but good for aggregation and merging. A general export into a visualizable format (wide, denormalized) is needed.
