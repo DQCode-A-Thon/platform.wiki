@@ -1,9 +1,9 @@
-Jeff, Lisa, Erin, Maile-
+Jeff, Lisa, Erin, Maile Notes--
 1. Network mapping of dim_sets (where are there linkages that can be leveraged)
-2. High-value dimensions ( like time, anything)
-3. 
-
-
+2. High-value dimensions ( like time, dimensions that are used frequently in measures, measures with lots of results)
+3. Moved from network map --> starburst map of dim_sets --> horizontal icicle to visualize use of dim_set within sets ("dim_set sets")
+4. With dim_set --> heat map of dimension ratio of value count to value count total (example condition); if 2 dimensions--> 2 heat maps dim 1 x dim 2 -value 1, dim 1 x dim 2-value 2, dim 1 x dim i. But then need to go dim 2 x dim 1, etc.   
+5. Key dimensions --like year, age, gender (consider how to explore)
 
 # InfoViz DQ Platform
 
