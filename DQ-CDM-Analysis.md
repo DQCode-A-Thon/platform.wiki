@@ -12,6 +12,7 @@ This is a powerful model but the data transformations make the different data so
 * Time formats are inconsistent
 * Sometimes the dim_name provides categorical information, sometimes the dim_value provides the categorical information (phis does this - there is only one dimension set).
 * It is awkward to have a fixed number of dimensions in the dimension set table. Why not take advantage of the star schema design and make it unlimited?
+* There are implicit hierarchies that aren't captured in a structured way - MS and PCORnet use underscore as a measure name
 
 ## General
 * Naming conventions are not consistent (this was discussed at lunch on Saturday).
