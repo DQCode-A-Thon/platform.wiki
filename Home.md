@@ -1,12 +1,14 @@
 ## Sigfried, Jeff, Lisa, Erin, Maile,Taylor Swizec Group Notes--
-1. We explored methods of using the dimension sets as a navigation too.
+1. We explored methods of using the dimension sets as a navigation tool.
          ** Network mapping of dim_sets (where are there linkages that can be leveraged)
          ** High-value dimensions ( like time, dimensions that are used frequently in measures, measures with lots of results)
 2. Explored available datasets for best substrate - OMOP/Achilles provided the most valuable transformation into the DQ-CDM
 3. Worked through various visual exploration options: network map --> starburst map of dim_sets --> horizontal icicle to visualize use of dim_set within sets ("dim_set sets")
 4.. With dim_set --> heat map of dimension ratio of value count to value count total (example condition); if 2 dimensions--> 2 heat maps dim 1 x dim 2 -value 1, dim 1 x dim 2-value 2, dim 1 x dim i. But then need to go dim 2 x dim 1, etc.   
-5. Key dimensions --like year, age, gender (consider how to explore)
-6. Suggestions: 
+5. Key dimensions --like year, age, gender (consider how to tag, explore)
+6. If you only have your own data to monitor the process of data acquisition - what methods can use to do this. 
+**Statistical Process Control (Statistical Quality Control - need learn more) methods based on data data-time capture (not ETL/db acquisition date)
+7. Suggestions: 
 **need conventions for transforming DQ measures to CDM, especially regarding dim_set name,
 **classifying DQ measures by type - [completeness, fidelity, uniqueness, plausibility] and [verification, validation]
 
