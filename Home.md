@@ -6,12 +6,12 @@ collection of aggregate measures stored in the DQ CDM format.
 Due to the scope of our ambitions and [challenges posed
 by the sample data at hand](./DQ-CDM-Analysis), we were unable to produce usable 
 software during the three days of the code-a-thon. We have,
-however, continued working beyond the code-a-thon and *have
-developed a visualization platform that*, still in an embryonic
-stage, already *makes it possible quickly understand the overall
-shape and contents of a DQ CDM dataset and even to do some
-rudimentary analysis of the data quality measures included
-in that dataset.*
+however, continued working beyond the code-a-thon and 
+have now **developed a visualization platform** that, still in an embryonic
+stage, already makes it possible 
+
+  * to quickly understand the overall shape and contents of a DQ CDM dataset, and even 
+  * to do some rudimentary analysis of the data quality measures included in that dataset.
 
 
 
