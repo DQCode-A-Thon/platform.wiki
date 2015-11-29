@@ -11,4 +11,7 @@ models.
 
 In this overview we see all 36 Grouping Sets appearing in this dataset. But some of these contain a lot more data than others. We can change the sizing function for the leaf nodes (these at the ends). [click] Now we see the handful of grouping sets where most of the data resides.
 
+[mouseover observation_concept_id...age_decile] 16 distinct values...., 1,775 dimension combinations
+(forgot agg methods in interface?)
+
 https://dq-cdm.herokuapp.com/dimsetsets?schema=hospital_dq
