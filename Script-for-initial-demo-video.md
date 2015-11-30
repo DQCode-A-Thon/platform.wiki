@@ -9,9 +9,19 @@ models.
 
 [pick hospital] This horizontal icicle chart gives us an overview of Grouping Sets. Each dark blue rectangle or node on this chart represents a way the data have been grouped in the dataset. [mouseover hospital] So, we have one grouping by condition_concept_id. Another by condition_concept_id and calendar_month. condition_concept_id and gender_concept_id. There is *not* a grouping by condition_concept_id and calendar_year, but there is one that includes all four of these dimensions: condition_concept_id, calendar_year, gender_concept_id, and age_decile.
 
-In this overview we see all 36 Grouping Sets appearing in this dataset. But some of these contain a lot more data than others. We can change the sizing function for the leaf nodes (these at the ends). [click] Now we see the handful of grouping sets where most of the data resides.
+In this overview we see all 36 Grouping Sets appearing in this dataset. But some of these contain a lot more data than others. We can change the node sizing function. [click] Now we see the handful of grouping sets where most of the data resides. [back to uniform size]
 
 [mouseover observation_concept_id...age_decile] 16 distinct values...., 1,775 dimension combinations
-(forgot agg methods in interface?)
 
-https://dq-cdm.herokuapp.com/dimsetsets?schema=hospital_dq
+[switch to synpuf] The overall shape and dimension names and grouping sets appear identical when we switch to the synthetically generated data, but that's not too surprising since that and the hospital data both come from the OMOP data model. [count size] Though we do see some differences in the sizes of the data in the grouping sets.
+
+[pcornet] But going to pcornet we see a completely different set of dimension names and different groupings.
+
+[ms] MiniSentinel has a lot more grouping sets and more dimensions in a lot of them. You can't even see their names without resizing [count size]. And this seems a bit surprising: mean and stddev are here as dimensions? I would have thought they would be measurements or results. But back to this later.
+
+[phis] Now, this one is very different from the rest. Only a single grouping set. And where the others tended to have 1 or 2 measures per grouping set, this one has 139.
+
+[face?] Before going on to look at details, let's consider a couple use cases for this tool. 
+
+Let's say you've got a bunch of data quality data and you've decided to create a DQ CDM model version of it for one reason or another. Even with the features we've seen so far, you could use this tool to get a sense of what you've done as you proceed in your ETL process. The DQ CDM is complex, so you may think you've put the data in in the expected way, but check this visualization and see that you've done something other than you intended: put result value data in dimension fields, for instance. The DQ CDM is also
+
