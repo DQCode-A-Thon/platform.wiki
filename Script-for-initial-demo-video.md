@@ -23,5 +23,7 @@ In this overview we see all 36 Grouping Sets appearing in this dataset. But some
 
 [face?] Before going on to look at details, let's consider a couple use cases for this tool. 
 
-Let's say you've got a bunch of data quality data and you've decided to create a DQ CDM model version of it for one reason or another. Even with the features we've seen so far, you could use this tool to get a sense of what you've done as you proceed in your ETL process. The DQ CDM is complex, so you may think you've put the data in in the expected way, but check this visualization and see that you've done something other than you intended: put result value data in dimension fields, for instance. The DQ CDM is also
+Let's say you've got a bunch of data quality data and you've decided to create a DQ CDM model version of it for one reason or another. Even with the features we've seen so far, you could use this tool to get a sense of what you've done as you proceed in your ETL process. The DQ CDM is complex, so you may think you've put the data in in the expected way, but check this visualization and see that you've done something other than you intended: put result value data in dimension fields, for instance. The DQ CDM is also a developing standard, both in terms of its actual structure and in terms of expectations for how data from source models will be stored in it. We might expect that anyone bringing new data to the DQ CDM will have access to a reference example. And, however the reference example might be structured, this platform will be a quick way to see if a port of new data to the CDM corresponds reasonably to the reference example.
+
+Now let's drill into some details. W
 
